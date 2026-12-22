@@ -1,0 +1,148 @@
+﻿@{
+    ViewData["Title"] = "Ana Sayfa";
+}
+
+<section class="hero-section">
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+        <span class="hero-small-title">KARADENİZ'İN SAKLI CENNETİ</span>
+
+        <h1>
+            Doğanın Kalbinde<br />
+            <span>Gümüşhane</span>
+        </h1>
+
+        <p>
+            Tarihin izlerini, doğanın güzelliğini ve eşsiz
+            kültürünü keşfetmeye hazır mısın?
+        </p>
+
+        <div class="hero-buttons">
+            <a asp-controller="GezilecekYerler"
+               asp-action="Index"
+               class="btn btn-discover">
+                Şehri Keşfet
+            </a>
+
+            <a href="#kesfet" class="btn btn-outline-light">
+                Daha Fazlası
+            </a>
+        </div>
+    </div>
+
+    <div class="hero-bottom">
+        <span>40°27' KUZEY — 39°28' DOĞU</span>
+        <span>GÜMÜŞHANE / TÜRKİYE</span>
+    </div>
+</section>
+
+<section class="intro-section" id="kesfet">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+                <span class="section-label">BİZİM ŞEHRİMİZ</span>
+
+                <h2 class="section-title">
+                    Her Köşesinde<br />
+                    Bir Hikâye Saklı
+                </h2>
+
+                <p class="intro-text">
+                    Gümüşhane; yemyeşil yaylaları, büyüleyici
+                    mağaraları, tarihi yapıları ve kendine özgü
+                    lezzetleriyle keşfedilmeyi bekleyen eşsiz
+                    bir Anadolu şehridir.
+                </p>
+
+                <p class="intro-text">
+                    Doğayla tarihin iç içe geçtiği bu güzel
+                    şehirde her yolculuk yeni bir keşiftir.
+                </p>
+
+                <a asp-controller="Kultur"
+                   asp-action="Index"
+                   class="text-link">
+                    Gümüşhane'yi Tanı →
+                </a>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="intro-image">
+                    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+                         alt="Doğal manzara" />
+                    <div class="image-caption">
+                        <span>DOĞANIN VE HUZURUN ŞEHRİ</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="explore-section">
+    <div class="container">
+
+        <div class="section-heading text-center">
+            <span class="section-label">KEŞFETMEYE BAŞLA</span>
+            <h2 class="section-title">Gümüşhane'de Seni Neler Bekliyor?</h2>
+            <p>Şehrin güzelliklerini farklı yönleriyle keşfet.</p>
+        </div>
+
+        <div class="row g-4 mt-4">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="explore-card">
+                    <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027"
+                         alt="Doğa ve manzara" />
+                    <div class="explore-card-content">
+                        <span>01 / KEŞİF</span>
+                        <h3>Gezilecek Yerler</h3>
+                        <p>Gümüşhane'nin eşsiz doğal güzelliklerini keşfet.</p>
+                        <a asp-controller="GezilecekYerler"
+                           asp-action="Index">Keşfet →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="explore-card">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554"
+                         alt="Yöresel yemekler" />
+                    <div class="explore-card-content">
+                        <span>02 / LEZZET</span>
+                        <h3>Yöresel Lezzetler</h3>
+                        <p>Gümüşhane mutfağının özel tatlarını tanı.</p>
+                        <a asp-controller="Lezzetler"
+                           asp-action="Index">Keşfet →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="explore-card">
+                    <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2"
+                         alt="Tarihi mimari" />
+                    <div class="explore-card-content">
+                        <span>03 / TARİH</span>
+                        <h3>Kültür ve Tarih</h3>
+                        <p>Geçmişten günümüze uzanan hikâyeleri öğren.</p>
+                        <a asp-controller="Kultur"
+                           asp-action="Index">Keşfet →</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="quote-section">
+    <div class="container text-center">
+        <span>GÜMÜŞHANE'YE HOŞ GELDİN</span>
+        <h2>Bir Şehirden Çok Daha Fazlası...</h2>
+        <p>Her mevsim başka güzel, her köşesi keşfedilmeye değer.</p>
+    </div>
+</section>

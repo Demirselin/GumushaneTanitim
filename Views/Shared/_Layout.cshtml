@@ -1,0 +1,70 @@
+﻿
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Gümüşhane'yi Keşfet</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+            <div class="container">
+                <a class="navbar-brand fw-bold" asp-controller="Home" asp-action="Index">
+                    GÜMÜŞHANE
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#mainNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Home" asp-action="Index">Ana Sayfa</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="GezilecekYerler" asp-action="Index">Gezilecek Yerler</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Lezzetler" asp-action="Index">Yöresel Lezzetler</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Kultur" asp-action="Index">Kültür ve Tarih</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Galeri" asp-action="Index">Galeri</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Iletisim" asp-action="Index">İletişim</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <footer class="site-footer">
+        <div class="container text-center">
+            <h4>Gümüşhane'yi Keşfet</h4>
+            <p>Doğanın, tarihin ve kültürün buluştuğu şehir.</p>
+            <p>© 2026 Gümüşhane Tanıtım Portalı</p>
+        </div>
+    </footer>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

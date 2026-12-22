@@ -1,0 +1,104 @@
+﻿@model List<GumushaneTanitim.Models.GezilecekYer>
+
+@{
+    ViewData["Title"] = "Gezilecek Yerler";
+}
+
+<section class="places-hero">
+    <div class="places-hero-overlay"></div>
+    <div class="container places-hero-content">
+        <span class="places-label">GÜMÜŞHANE'Yİ KEŞFET</span>
+        <h1>Her Yolculuk<br /><span>Bir Keşifle Başlar.</span></h1>
+        <p>Doğanın saklı güzelliklerinden tarihin izlerine uzanan eşsiz bir yolculuk.</p>
+        <a href="#yerler" class="btn btn-discover">Yerleri Keşfet</a>
+    </div>
+</section>
+
+<section class="places-section" id="yerler">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="section-label">KEŞFEDİLMEYİ BEKLEYEN GÜZELLİKLER</span>
+            <h2 class="section-title">Gümüşhane'nin Öne Çıkan Yerleri</h2>
+            <p class="places-description">
+                Şehrin doğal ve tarihi zenginliklerini yakından tanı.
+            </p>
+        </div>
+
+        <div class="places-search">
+            <input type="text" id="yerArama"
+                   class="form-control"
+                   placeholder="Bir yer ara... Örneğin Karaca Mağarası" />
+        </div>
+
+        <div class="place-filters text-center mb-5">
+            <button class="place-filter active" data-filter="Tümü">Tümü</button>
+            <button class="place-filter" data-filter="Doğa">Doğa</button>
+            <button class="place-filter" data-filter="Şelale">Şelale</button>
+            <button class="place-filter" data-filter="Göl">Göl</button>
+            <button class="place-filter" data-filter="Tarih">Tarih</button>
+        </div>
+
+        <div class="row g-4" id="yerListesi">
+            @foreach (var yer in Model)
+            {
+                <div class="col-md-6 col-lg-4 place-item"
+                     data-category="@yer.Kategori"
+                     data-name="@yer.Baslik.ToLower()">
+
+                    <div class="place-card">
+                        <div class="place-image">
+                            <img src="@yer.ResimUrl"
+                                 alt="@yer.Baslik"
+                                 class="place-click-image"
+                                 data-bs-toggle="modal"
+                                 data-bs-target="#fotoModal"
+                                 style="cursor: pointer;" />
+                            <span class="place-category">@yer.Kategori</span>
+                        </div>
+
+                        <div class="place-card-content">
+                            <span class="place-location">⌖ @yer.Konum</span>
+                            <h3>@yer.Baslik</h3>
+                            <p>@yer.Aciklama</p>
+                            <a href="#" class="place-link">Yeri Keşfet →</a>
+                        </div>
+                    </div>
+
+                </div>
+            }
+        </div>
+
+        <div id="sonucYok" class="text-center mt-4" style="display:none;">
+            Aradığın kriterlere uygun bir yer bulunamadı.
+        </div>
+
+    </div>
+</section>
+<!-- FOTOĞRAF BÜYÜTME MODALI -->
+<div class="modal fade" id="fotoModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content bg-dark">
+
+            <div class="modal-header border-0">
+                <h5 class="modal-title text-white" id="fotoBaslik">
+                    Fotoğraf
+                </h5>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal">
+                </button>
+            </div>
+
+            <div class="modal-body text-center">
+                <img id="buyukFoto"
+                     src=""
+                     alt=""
+                     class="img-fluid rounded"
+                     style="max-height: 80vh; width: auto;" />
+            </div>
+
+        </div>
+    </div>
+</div>2.de
