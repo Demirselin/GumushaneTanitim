@@ -8,5 +8,8 @@ namespace GumushaneTanitim.Models
         public string Aciklama { get; set; } = "";
         public string Kategori { get; set; } = "";
         public string ResimUrl { get; set; } = "";
+
+        public List<string> Malzemeler { get; set; } = new();
+        public List<string> Yapilis { get; set; } = new();
     }
 }

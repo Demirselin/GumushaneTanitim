@@ -1,5 +1,66 @@
-﻿@*
-    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
-*@
+﻿@model List<string>
+
 @{
+    ViewData["Title"] = "Galeri";
 }
+
+<section class="places-hero">
+    <div class="container">
+        <span class="hero-tag">GÜMÜŞHANE'DEN KARELER</span>
+        <h1>Fotoğraf Galerisi</h1>
+        <p>Gümüşhane'nin doğal güzelliklerini, tarihi yapılarını ve yöresel lezzetlerini fotoğraflarla keşfedin.</p>
+    </div>
+</section>
+
+<section class="container py-5">
+
+    <div class="text-center mb-5">
+        <h2 class="section-title">Gümüşhane'den Görüntüler</h2>
+        <p class="text-muted">Şehrin güzelliklerinden seçilmiş fotoğraflar.</p>
+    </div>
+
+    <div class="row g-4">
+
+        @foreach (var fotograf in Model)
+        {
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm place-card h-100">
+
+                    <img src="@fotograf"
+                         class="card-img-top gallery-image"
+                         alt="Gümüşhane fotoğrafı"
+                         data-bs-toggle="modal"
+                         data-bs-target="#galeriModal"
+                         style="height:260px; object-fit:cover; cursor:pointer;" />
+
+                </div>
+            </div>
+        }
+
+    </div>
+
+</section>
+
+<div class="modal fade" id="galeriModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content bg-dark">
+
+            <div class="modal-header border-0">
+                <h5 class="modal-title text-white">Gümüşhane Fotoğraf Galerisi</h5>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body text-center">
+                <img id="galeriBuyukFoto"
+                     src=""
+                     alt="Gümüşhane"
+                     class="img-fluid rounded"
+                     style="max-height:80vh;" />
+            </div>
+
+        </div>
+    </div>
+</div>

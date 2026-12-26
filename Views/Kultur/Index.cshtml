@@ -1,5 +1,117 @@
-﻿@*
-    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
-*@
+﻿@model List<GumushaneTanitim.Models.Kultur>
+
 @{
+    ViewData["Title"] = "Kültür ve Tarih";
 }
+
+<section class="places-hero">
+    <div class="container">
+        <span class="hero-tag">GÜMÜŞHANE'NİN MİRASI</span>
+        <h1>Kültür ve Tarih</h1>
+        <p>Gümüşhane'nin köklü tarihini, geleneklerini ve kültürel zenginliklerini keşfedin.</p>
+    </div>
+</section>
+
+<section class="container py-5">
+
+    <div class="text-center mb-4">
+        <h2 class="section-title">Tarihten Günümüze Gümüşhane</h2>
+        <p class="text-muted">Geçmişin izlerini ve kültürel değerlerimizi yakından tanıyın.</p>
+    </div>
+
+    <div class="row mb-4 align-items-center">
+        <div class="col-lg-5 mb-3">
+            <input type="text"
+                   id="kulturArama"
+                   class="form-control form-control-lg"
+                   placeholder="Kültürel değer ara..." />
+        </div>
+
+        <div class="col-lg-7 mb-3">
+            <div class="d-flex flex-wrap gap-2 justify-content-lg-end">
+                <button class="btn btn-success kultur-filter active" data-filter="Tümü">Tümü</button>
+                <button class="btn btn-outline-success kultur-filter" data-filter="Tarihi Yapı">Tarihi Yapılar</button>
+                <button class="btn btn-outline-success kultur-filter" data-filter="Antik Kent">Antik Kentler</button>
+                <button class="btn btn-outline-success kultur-filter" data-filter="Müze">Müzeler</button>
+                <button class="btn btn-outline-success kultur-filter" data-filter="Doğal Miras">Doğal Miras</button>
+                <button class="btn btn-outline-success kultur-filter" data-filter="Gelenek">Gelenekler</button>
+                <button class="btn btn-outline-success kultur-filter" data-filter="El Sanatı">El Sanatları</button>
+                <button class="btn btn-outline-success kultur-filter" data-filter="Mimari">Mimari</button>
+                <button class="btn btn-outline-success kultur-filter" data-filter="Tarihi Yerleşim">Tarihi Yerleşimler</button>
+                <button class="btn btn-outline-success kultur-filter" data-filter="Tarih">Tarih</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4" id="kulturListesi">
+
+        @foreach (var kultur in (Model ?? new List<GumushaneTanitim.Models.Kultur>() ))
+        {
+            <div class="col-md-6 col-lg-4 kultur-item"
+                 data-category="@kultur.Kategori"
+                 data-name="@kultur.Baslik.ToLower()">
+
+                <div class="card h-100 shadow-sm border-0 place-card">
+
+                    <img src="@kultur.ResimUrl"
+                         class="card-img-top place-click-image"
+                         alt="@kultur.Baslik"
+                         data-bs-toggle="modal"
+                         data-bs-target="#kulturFotoModal"
+                         style="height:230px; object-fit:cover; cursor:pointer;" />
+
+                    <div class="card-body d-flex flex-column p-4">
+
+                        <span class="badge bg-success align-self-start mb-3">
+                            @kultur.Kategori
+                        </span>
+
+                        <h5 class="card-title fw-bold">@kultur.Baslik</h5>
+
+                        <p class="text-muted small mb-2">
+                            <i class="bi bi-geo-alt"></i> @kultur.Konum
+                        </p>
+
+                        <p class="card-text text-muted">
+                            @kultur.Aciklama
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+        }
+
+    </div>
+
+    <div id="kulturSonucYok" class="text-center py-5" style="display:none;">
+        <h5>Aradığınız kültürel değer bulunamadı.</h5>
+        <p class="text-muted">Başka bir kelime veya kategori deneyin.</p>
+    </div>
+
+</section>
+
+<div class="modal fade" id="kulturFotoModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content bg-dark">
+
+            <div class="modal-header border-0">
+                <h5 class="modal-title text-white" id="kulturFotoBaslik">
+                    Kültür ve Tarih
+                </h5>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body text-center">
+                <img id="buyukKulturFoto"
+                     src=""
+                     alt=""
+                     class="img-fluid rounded"
+                     style="max-height:80vh; width:auto;" />
+            </div>
+
+        </div>
+    </div>
+</div>

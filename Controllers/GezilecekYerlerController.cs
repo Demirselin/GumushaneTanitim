@@ -49,8 +49,8 @@ namespace GumushaneTanitim.Controllers
                 {
                     Id = 5,
                     Baslik = "Artebel Gölleri Tabiat Parkı",
-                    Aciklama = "Tarihi taş yapıları ve kendine özgü mimarisiyle geçmişten izler taşıyor.",
-                    Konum = "Dumanlı",
+                    Aciklama = "Buzul gölleri,yemyeşil doğası ve eşsiz manzaralarıyla doğaseverlerin ilgisini çekiyor. ",
+                    Konum = "Torul",
                     Kategori = "Tarih",
                     ResimUrl = "/images/artebel-golu.jpg"
                 },
@@ -58,18 +58,18 @@ namespace GumushaneTanitim.Controllers
                 {
                     Id = 6,
                     Baslik = "Örümcek Ormanı Tabiat Koruma Alanı",
-                    Aciklama = "Tarihi taş yapıları ve kendine özgü mimarisiyle geçmişten izler taşıyor.",
-                    Konum = "Dumanlı",
-                    Kategori = "Tarih",
-                    ResimUrl = "/images/artebel-golu.jpg"
+                    Aciklama = "Yaşları yüzlerce yılı bulan görkemli ağaçlarıyla doğal bir orman mirası sunuyor.",
+                    Konum = "Kürtün",
+                    Kategori = "Doğa",
+                    ResimUrl = "/images/orumcek-park.jpg"
                 },
                   new GezilecekYer
                 {
                     Id = 7,
                     Baslik = "Çağlayandibi Şelalesi Tabiat Parkı",
-                    Aciklama = "Tarihi taş yapıları ve kendine özgü mimarisiyle geçmişten izler taşıyor.",
-                    Konum = "Dumanlı",
-                    Kategori = "Tarih",
+                    Aciklama = "Gürül gürül akan şelalesi ve yemyeşil çevresiyle huzurlu bir doğa ortamı oluşturuyor",
+                    Konum = "Kürtün",
+                    Kategori = "Doğa",
                     ResimUrl = "/images/caglayandibi-tabiat.jpeg"
                 },
 
@@ -77,8 +77,8 @@ namespace GumushaneTanitim.Controllers
                 {
                     Id = 8,
                     Baslik = "İkizevler Kent Müzesi",
-                    Aciklama = "Tarihi taş yapıları ve kendine özgü mimarisiyle geçmişten izler taşıyor.",
-                    Konum = "Dumanlı",
+                    Aciklama = "Gümüşhanenin tarihi,kültürel değerleri ve geleneksel yaşamına ait eserleri ziyaretçilerle buluşturuyor.",
+                    Konum = "Merkez",
                     Kategori = "Tarih",
                     ResimUrl = "/images/ikizevler.jpeg"
                 },
@@ -86,17 +86,17 @@ namespace GumushaneTanitim.Controllers
                 {
                     Id = 9,
                     Baslik = "Karşıyaka Tabiat Parkı",
-                    Aciklama = "Tarihi taş yapıları ve kendine özgü mimarisiyle geçmişten izler taşıyor.",
-                    Konum = "Dumanlı",
-                    Kategori = "Tarih",
+                    Aciklama = "Doğal güzellikleri ve sakin atmosferiyle şehir hayatından uzaklaşmak isteyenlere keyifli bir alan sunuyor.",
+                    Konum = "Merkez",
+                    Kategori = "Doğa",
                     ResimUrl = "/images/caglayandibi-tabiat.jpeg"
                 },
                     new GezilecekYer
                 {
                     Id = 10,
                     Baslik = "Köse Tabiat Parkı",
-                    Aciklama = "Tarihi taş yapıları ve kendine özgü mimarisiyle geçmişten izler taşıyor.",
-                    Konum = "Dumanlı",
+                    Aciklama = "Geniş yeşil alanları ve temiz havasıyla doğayla iç içe vakit geçirme imkanı sağlıyor",
+                    Konum = "Köse",
                     Kategori = "Tarih",
                     ResimUrl = "/images/kose-tabiat.jpg"
                 },
@@ -105,26 +105,17 @@ namespace GumushaneTanitim.Controllers
                     Id = 11,
                     Baslik = "Kov Kalesi",
                     Aciklama = "Tarihi taş yapıları ve kendine özgü mimarisiyle geçmişten izler taşıyor.",
-                    Konum = "Dumanlı",
+                    Konum = "Merkez",
                     Kategori = "Tarih",
                     ResimUrl = "/images/kov-kalesi.jpg"
-                },
-                          new GezilecekYer
-                {
-                    Id = 12,
-                    Baslik = "Örümcek Ormanı Tabiat Koruma Alanı",
-                    Aciklama = "Tarihi taş yapıları ve kendine özgü mimarisiyle geçmişten izler taşıyor.",
-                    Konum = "Dumanlı",
-                    Kategori = "Tarih",
-                    ResimUrl = "/images/orumcektabiatkorumalani.jpg"
                 },
 
                  new GezilecekYer
                 {
-                    Id = 13,
+                    Id = 12,
                     Baslik = "Satala (Sadak) Antik Kenti",
                     Aciklama = "Tarihi taş yapıları ve kendine özgü mimarisiyle geçmişten izler taşıyor.",
-                    Konum = "Dumanlı",
+                    Konum = "Kelkit",
                     Kategori = "Tarih",
                     ResimUrl = "/images/satala-antik.jpg"
                 },
